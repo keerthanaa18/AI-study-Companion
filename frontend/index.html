@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Smart Study Companion</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🧠 Smart Study Companion</h1>
+
+    <!-- Mood Detector -->
+    <section>
+      <h2>1. Mood Checker</h2>
+      <input type="text" id="moodInput" placeholder="How do you feel today?" />
+      <button onclick="checkMood()">Analyze Mood</button>
+      <p id="moodResult"></p>
+    </section>
+
+    <!-- Study Scheduler -->
+    <section>
+      <h2>2. Study Planner</h2>
+      <input type="text" id="subjectsInput" placeholder="Subjects (comma separated)" />
+      <input type="number" id="hoursInput" placeholder="Total Hours" />
+      <button onclick="createSchedule()">Generate Schedule</button>
+      <pre id="scheduleOutput"></pre>
+    </section>
+
+    <!-- Resource Recommender -->
+    <section>
+      <h2>3. Resource Finder</h2>
+      <input type="text" id="resourceInput" placeholder="Enter Subject (e.g., Math)" />
+      <button onclick="getResources()">Find Resources</button>
+      <ul id="resourceList"></ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+
+
+</body>
+</html>
